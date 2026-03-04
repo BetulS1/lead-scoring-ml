@@ -1,1 +1,1 @@
-# lead-scorinng-ml
+# lead-scoring-ml
